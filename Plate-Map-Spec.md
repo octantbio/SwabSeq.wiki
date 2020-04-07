@@ -17,7 +17,7 @@ The "_constants" sheet defines the plates present in the experiment and any vari
 
 ![plate-maps_plate](https://user-images.githubusercontent.com/5787022/78623298-2f96bc00-783c-11ea-9457-8fd1be1ea8ee.PNG)
 
-If values for a variable change within any plate, that variable must be specified in its own tab in plate layout format. In the example above, the values for variables "index," "index2," "Twist_RNA_copies," etc. are specified for each well of each plate. Because the values for "index" were the same for plates 1 and 2, they can be specified with a plate named "Plate1-2."
+If values for a variable change within any plate, that variable must be specified in its own sheet in plate layout format. In the example above, the values for variables "index," "index2," "Twist_RNA_copies," etc. are specified for each well of each plate. Because the values for "index" were the same for plates 1 and 2, they can be specified with a plate named "Plate1-2."
 
 ## Generating a Sample Sheet
 
