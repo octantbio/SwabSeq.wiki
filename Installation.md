@@ -2,7 +2,7 @@
 
 ### Docker
 
-The computational pipeline is contained in a [docker image](https://hub.docker.com/octantbio/swab-seq). We strongly recommend using it for your analyses. Follow the official docs for: [MacOS](https://docs.docker.com/docker-for-mac/install/), [Linux](https://docs.docker.com/install/linux/docker-ce/ubuntu/), or [Windows](https://docs.docker.com/docker-for-windows/install/).
+The computational pipeline is contained in a [docker image](https://hub.docker.com/repository/docker/octant/swab-seq). We strongly recommend using it for your analyses. Follow the official docs for: [MacOS](https://docs.docker.com/docker-for-mac/install/), [Linux](https://docs.docker.com/install/linux/docker-ce/ubuntu/), or [Windows](https://docs.docker.com/docker-for-windows/install/).
 
 Next, choose one of the following:
 
