@@ -15,33 +15,23 @@ docker pull octant/swab-seq
 **B.** Build it yourself
 
 ```
-git clone https://github.com/octantbio/swab-seq.git
+git clone https://github.com/octantbio/SwabSeq.git
 cd octopus/docker
 docker build .
 ```
 
-It is possible to run the analyses without `docker`, but we would not recommended it. If you insist, see the [dockerfile](docker/Dockerfile) for help.
+It is possible to run the analyses without `docker`, but we would not recommended it. If you insist, see the [dockerfile](https://github.com/octantbio/SwabSeq/blob/master/docker/Dockerfile) for help.
 
-### SWAB-seq Code
+### SwabSeq Code
 
 If you haven't already, clone this repository
 
 ```
-git clone https://github.com/octantbio/swab-seq.git
+git clone https://github.com/octantbio/SwabSeq.git
 ```
 
-or unzip the [latest release](https://github.com/octantbio/swab-seq/releases) tarball.
+or unzip the [latest release](https://github.com/octantbio/SwabSeq/releases) tarball.
 
 ## Hardware
 
-For optimal performance, we recommend deploying on a machine with at least 32 GB of RAM and 16 cores. We use [GNU Parallel](https://www.gnu.org/software/parallel/) to distribute tasks where possible, and empirically, the RAM requirements seems to scale with the number of cores (e.g. 64 GB of RAM for 64 cores). The compute times (for 384 wells) scale asymptotically, suggesting a potential disk bottleneck.
-
-```
-64 cores -> 64 GB RAM -> 13 Mins
-32 cores -> 32 GB RAM -> 15 Mins
-24 cores -> 24 GB RAM -> 20 Mins
-16 cores -> 16 GB RAM -> 25 Mins
-8  cores ->  8 GB RAM -> 45 Mins
-```
-
-We performed all trials on two Intel(R) Xeon(R) Gold 6130 CPUs @ 2.10GHz, limiting the cores through the docker `--cpuset-cpus=N` flag, and estimated peak RAM usage with `/bin/free`.
+For optimal performance, we recommend deploying on a machine with at least 16 GB of RAM and 6 cores.
