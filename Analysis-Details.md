@@ -1,9 +1,9 @@
 ## Directory Structure
 
-The `swab-seq` directory is set up as follows:
+The `SwabSeq` directory is set up as follows:
 
 ```
-swab-seq
+SwabSeq
 ├── analyses
 │   └── < notebooks, .Rmd's, etc broken out into unique folders >
 ├── data
@@ -23,11 +23,8 @@ swab-seq
 ├── Makefile
 ├── pipeline
 │   ├── 200402_NB552046_0038_AHLHM2BGXF
-│   └── < intermediate files >
+│   └── < sequence count files >
 ├── README.md
-├── results
-│   ├── 200402_NB552046_0038_AHLHM2BGXF
-│   └── < processed data and qc results >
 └── src
     └── < scripts, libraries, etc >
 ```
@@ -49,7 +46,7 @@ cd data/plate-maps/200402_run04
 
 This will generate `SampleSheet.csv` in the current working directory. You will then use this sample sheet to demultiplex the sequencing data.
 
-[1]:https://github.com/octantbio/swab-seq/wiki/Plate-Map-Spec
+[1]:https://github.com/octantbio/SwabSeq/wiki/Plate-Map-Spec
 
 #### Sequencing Data
 
@@ -58,11 +55,11 @@ Each folder within `data/seq-runs` must contain two things:
 - de-multiplexed fastq's (that are Gzipped!)
 - SampleSheet.csv
 
-We've provided a tool `src/link-data.py` that will automatically parse Illumina sequencing directories for the de-multiplexed fastq's and the SampleSheet, and create symlinks to them in a properly named folder
+We've provided the tool `src/link-data.py` that will automatically parse Illumina sequencing directories for the de-multiplexed fastq's and the SampleSheet, and create symlinks to them in a properly named folder
 
 ```
 cd data/seq-runs
-../../src/link-data.py /PATH/TO/RAW-DATA/run-id
+../../src/link-data.py /PATH/TO/RAW-DATA/[ILLUMINA_RUN_ID}
 ```
 
 In addition, `link-data.py` will ignore any reads that couldn't be de-multiplexed (`Undetermined*.fastq.gz`). 
@@ -79,7 +76,7 @@ First, spin up a new docker container
 docker run -d --rm \
   -e PASSWORD=[YOUR_PASSWORD] \
   -p 8787:8787 \
-  -v /PATH/TO/SWAB-SEQ_DIR:/home/rstudio/swab-seq \
+  -v /PATH/TO/SWAB-SEQ_DIR:/home/rstudio/SwabSeq \
   -v /PATH/TO/RAW-DATA:/PATH/TO/RAW-DATA \
   -e USERID="$(id -u [USER_NAME])" \
   -e UMASK=0002 \
@@ -97,10 +94,10 @@ Now that we've created a docker container, we can drop into it
 docker exec -it --user rstudio [CONTAINER_NAME] /bin/bash
 ```
 
-This will expose a bash shell where you can navigate to the `swab-seq` folder
+This will expose a bash shell where you can navigate to the `SwabSeq` folder
 
 ```
-cd swab-seq
+cd SwabSeq
 ```
 
 Now we can process our data with `make`
@@ -112,7 +109,7 @@ make all
 This will process any new sequencing runs in the `data/seq-runs/` folder, or those that have been modified. Alternatively, you can run specific analyses with
 
 ```
-make results/[ILLUMINA_RUN_ID]/results.tsv.gz
+make pipeline/[ILLUMINA_RUN_ID]/starcode.csv
 ```
 
 ### Analyzing the Results
@@ -143,7 +140,7 @@ docker run -d --rm \
   -e PASSWORD=[YOUR_PASSWORD] \
   -p 8787:8787 \
   -p 8888:8888 \
-  -v /PATH/TO/SWAB-SEQ_DIR:/home/rstudio/swab-seq \
+  -v /PATH/TO/SWAB-SEQ_DIR:/home/rstudio/SwabSeq \
   -e USERID="$(id -u [USER_NAME])" \
   -e UMASK=0002 \
   --name [CONTAINER_NAME] \
