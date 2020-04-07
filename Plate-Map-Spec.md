@@ -2,7 +2,7 @@
 
 We've implemented a method for specifying experimental variables in plate layout format inside an Excel 2010+ workbook. Here are the basics:
 
-- A "_constants" sheet specifies variables that are always constant across every plate.
+- A "_constants" sheet specifies variables that are always constant across every plate. The "Plate" column is required.
 - Each sheet specifies a variable and must contain the same plates as specified in the "_constants" sheet.
 - All other sheets that start with "_" are ignored
 - Plate names begin with "Plate" and specify single plates ("Plate2") or plate ranges ("Plate1-3,5-7").
