@@ -27,6 +27,8 @@ SwabSeq
 ├── pipeline
 │   ├── example
 │   │   └── < sequence count files >
+├── preliminary_development
+│   └── < data, .Rmd's, etc. from our initial development >
 ├── README.md
 └── src
     └── < scripts, libraries, etc >
