@@ -9,6 +9,8 @@ We've implemented a method for specifying experimental variables in plate format
 
 ## Constants Sheet
 
+
+
 ## Individual Plate Maps
 
 ## Generating a Sample Sheet
@@ -28,5 +30,5 @@ Four variables are *absolutely required* to demultiplex the data and count each 
 
 - Plate
 - assay (entries must match "assay" column in `data/barcode-map.csv`)
-- index (**primer** sequence - will be reverse complemented)
-- index2 (**primer** sequence - will be reverse complemented for a NextSeq run)
+- index (*primer sequence* - will be reverse complemented)
+- index2 (*primer* sequence* - will be reverse complemented for a NextSeq run)
