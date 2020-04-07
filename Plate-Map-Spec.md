@@ -36,7 +36,7 @@ Four variables are *absolutely required* to demultiplex the data and count each 
 
 - Plate
 - assay (entries must match "assay" column in `data/barcode-map.csv`)
-- index (*primer i7 sequence* - will be reverse complemented)
-- index2 (*primer i5 sequence* - will be reverse complemented for a NextSeq run)
+- index (*primer i7 index sequence* - will be reverse complemented)
+- index2 (*primer i5 index sequence* - will be reverse complemented for a NextSeq run)
 
 The downstream R analyses require additional variables specifying, for example, the number of copies of viral standards and spike-ins.
