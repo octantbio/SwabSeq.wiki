@@ -30,7 +30,7 @@ cd data/plate-maps/200402
 
 will prompt you for the header information (name, run name, date, type of sequencer) and generate `data/plate-maps/200402/SampleSheet.csv`. This file should be copied to the Illumina run directory for demultiplexing.
 
-# swab-seq specifics
+# SwabSeq specifics
 
 Four variables are *absolutely required* to demultiplex the data and count each expected sequence:
 
