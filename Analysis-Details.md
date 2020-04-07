@@ -9,7 +9,7 @@ swab-seq
 ├── data
 │   ├── barcode-map.csv
 │   ├── plate-maps
-│   │   ├── 200402_example
+│   │   ├── 200402
 │   │   │   ├── SARS-CoV-2_run04.xlsx
 │   │   │   ├── SampleSheet.csv
 │   │   ├── < experimental setup folders >
@@ -40,10 +40,10 @@ Our `Makefile` is set up to detect and process de-multiplexed fastq's in the `da
 
 Each folder within `data/plate-maps/` should contain a plate map for one experiment, in Microsoft Excel 2010+ format (please see our plate map spec [here][1]).
 
-While we have provided the `SampleSheet.csv` for processing the example data, you will need to generate a sample sheet from the plate map for any subsequent experiments, like this:
+While we have provided the `SampleSheet.csv` for processing the example plate map in `data/plate-maps/200402`, you will need to generate a sample sheet from the plate map for any subsequent experiments, like this:
 
 ```
-cd data/plate-maps/200402_example
+cd data/plate-maps/200402
 ../../../src/platemap2samp.py SARS-CoV-2_run04.xlsx
 ```
 
