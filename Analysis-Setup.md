@@ -12,8 +12,8 @@ SwabSeq
 ├── data
 │   ├── barcode-map.csv
 │   ├── plate-maps
-│   │   ├── 200402_run04
-│   │   │   ├── SARS-CoV-2_run04.xlsx
+│   │   ├── example
+│   │   │   ├── example-plate-map.xlsx
 │   │   │   ├── SampleSheet.csv
 │   │   ├── < experimental setup folders >
 │   ├── seq-runs
@@ -43,11 +43,11 @@ Each folder within `data/plate-maps/` should contain a plate map for one experim
 While we have provided the `SampleSheet.csv` for processing the example plate map in `data/plate-maps/200402`, you will need to generate a sample sheet from the plate map for any subsequent experiments, like this:
 
 ```
-cd data/plate-maps/200402_run04
-../../../src/platemap2samp.py SARS-CoV-2_run04.xlsx
+cd data/plate-maps/example
+../../../src/platemap2samp.py example-plate-map.xlsx
 ```
 
-This will generate `SampleSheet.csv` in the current working directory. You will then use this sample sheet to demultiplex the sequencing data.
+This will prompt you for some basic information about the sequencing run you will be performing (e.g. what instrument, number of reads, etc.). Fill those out according to your needs. After you will see `SampleSheet.csv` in the current working directory. You will then use this sample sheet to demultiplex the sequencing data.
 
 [1]:https://github.com/octantbio/SwabSeq/wiki/Plate-Map-Spec
 
