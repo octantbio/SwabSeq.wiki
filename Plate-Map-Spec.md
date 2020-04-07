@@ -5,7 +5,7 @@ We've implemented a method for specifying experimental variables in plate layout
 - A "_constants" sheet specifies variables that are always constant across every plate.
 - Each sheet specifies a variable and must contain the same plates as specified in the "_constants" sheet.
 - All other sheets that start with "_" are ignored
-- Plate names begin with "Plate" and specify single plates ("Plate2") or ranges of plates ("Plate1-3,5-7").
+- Plate names begin with "Plate" and specify single plates ("Plate2") or plate ranges ("Plate1-3,5-7").
 
 ## Constants Sheet
 
