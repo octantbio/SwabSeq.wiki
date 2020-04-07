@@ -9,7 +9,7 @@ swab-seq
 ├── data
 │   ├── barcode-map.csv
 │   ├── plate-maps
-│   │   ├── 200402
+│   │   ├── 200402_run04
 │   │   │   ├── SARS-CoV-2_run04.xlsx
 │   │   │   ├── SampleSheet.csv
 │   │   ├── < experimental setup folders >
