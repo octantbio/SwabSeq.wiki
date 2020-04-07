@@ -9,9 +9,11 @@ We've implemented a method for specifying experimental variables in plate format
 
 ## Constants Sheet
 
-
+![plate-maps_constants](https://user-images.githubusercontent.com/5787022/78623259-1aba2880-783c-11ea-956c-0891654b8522.PNG)
 
 ## Individual Plate Maps
+
+![plate-maps_plate](https://user-images.githubusercontent.com/5787022/78623298-2f96bc00-783c-11ea-9457-8fd1be1ea8ee.PNG)
 
 ## Generating a Sample Sheet
 
