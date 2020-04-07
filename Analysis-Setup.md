@@ -17,7 +17,7 @@ SwabSeq
 │   │   │   ├── SampleSheet.csv
 │   │   ├── < experimental setup folders >
 │   ├── seq-runs
-│   │   |── 200402_NB552046_0038_AHLHM2BGXF
+│   │   |── example
 │   │   │   ├── SampleSheet.csv
 │   │   │   └── *.fastq.gz
 │   │   └── < sequencing data to process >
@@ -25,8 +25,8 @@ SwabSeq
 │   └── Dockerfile
 ├── Makefile
 ├── pipeline
-│   ├── 200402_NB552046_0038_AHLHM2BGXF
-│   └── < sequence count files >
+│   ├── example
+│   │   └── < sequence count files >
 ├── README.md
 └── src
     └── < scripts, libraries, etc >
