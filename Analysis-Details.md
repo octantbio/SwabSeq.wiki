@@ -5,6 +5,9 @@ The `SwabSeq` directory is set up as follows:
 ```
 SwabSeq
 ├── analyses
+│   └── example
+│   │   └── example-analysis.Rmd
+│   │   └── example-analysis.md
 │   └── < notebooks, .Rmd's, etc broken out into unique folders >
 ├── data
 │   ├── barcode-map.csv
