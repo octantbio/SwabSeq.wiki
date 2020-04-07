@@ -166,4 +166,4 @@ jupyter lab
 
 and follow the directions.
 
-If you are planning on running JupyterLab from a server add the `--no-browser` and ` --ip=0.0.0.0` arguments to the above command. If you are having trouble accessing the interface try the suggestions [in this thread](https://github.com/ipython/ipython/issues/6193).
+If you are planning on running JupyterLab from a server, add the `--no-browser` and ` --ip=0.0.0.0` arguments to the above command. If you are having trouble accessing the interface try the suggestions [in this thread](https://github.com/ipython/ipython/issues/6193).
