@@ -43,7 +43,7 @@ Each folder within `data/plate-maps/` should contain a plate map for one experim
 While we have provided the `SampleSheet.csv` for processing the example plate map in `data/plate-maps/200402`, you will need to generate a sample sheet from the plate map for any subsequent experiments, like this:
 
 ```
-cd data/plate-maps/200402
+cd data/plate-maps/200402_run04
 ../../../src/platemap2samp.py SARS-CoV-2_run04.xlsx
 ```
 
