@@ -47,7 +47,9 @@ cd data/plate-maps/example
 ../../../src/platemap2samp.py example-plate-map.xlsx
 ```
 
-This will prompt you for some basic information about the sequencing run you will be performing (e.g. what instrument, number of reads, etc.). Fill those out according to your needs. After you will see `SampleSheet.csv` in the current working directory. You will then use this sample sheet to demultiplex the sequencing data.
+This will prompt you for some basic information about the sequencing run you will be performing (e.g. what instrument, number of reads, etc.). Fill those out according to your needs. After you will see `SampleSheet.csv` in the current working directory. 
+
+You can provide that SampleSheet to your Illumina instrument. Alternatively, you can run the machine in manual mode and demultiplex _ex post facto_ with Illumina's [bcl2fastq utility](https://support.illumina.com/sequencing/sequencing_software/bcl2fastq-conversion-software.html).
 
 [1]:https://github.com/octantbio/SwabSeq/wiki/Plate-Map-Spec
 
@@ -67,7 +69,7 @@ cd data/seq-runs
 
 In addition, `link-data.py` will ignore any reads that couldn't be de-multiplexed (`Undetermined*.fastq.gz`). 
 
-You can also manually copy the relevant files over.
+Alternatively, you can manually copy the relevant files over.
 
 ## Running the Analysis
 
