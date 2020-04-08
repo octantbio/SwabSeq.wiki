@@ -40,7 +40,7 @@ Our `Makefile` is set up to detect and process de-multiplexed fastq's in the `da
 
 #### Barcode Map
 
-The `data` folder comes pre-loaded with `barcode-map.csv`, which defines the expected PCR amplicon target sequences. You will need to add to it if you design primers other than the ones we used (please see details [here][2]).
+The `data` folder comes pre-loaded with `barcode-map.csv`, which defines sets of expected PCR amplicon target sequences. You will need to add to it if you design primers other than the ones we used (please see details [here][2]).
 
 #### Experimental Setup / Plate Maps
 
