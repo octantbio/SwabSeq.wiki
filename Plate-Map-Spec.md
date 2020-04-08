@@ -9,7 +9,7 @@ We've implemented a method for specifying experimental variables in plate layout
 
 ## Constants Sheet
 
-![plate-maps_constants](https://user-images.githubusercontent.com/5787022/78623259-1aba2880-783c-11ea-956c-0891654b8522.PNG)
+![plate-maps_constants](https://user-images.githubusercontent.com/5787022/78730818-c58d1e00-78f2-11ea-9b7f-14b21ef484f4.PNG)
 
 The "_constants" sheet defines the plates present in the experiment and any variable that takes a constant value within each plate. For example, in the experiment above, all samples from Plate1 were reverse transcribed at 64 degrees, while those from Plate 2 were RT'ed at 55 degrees.
 
