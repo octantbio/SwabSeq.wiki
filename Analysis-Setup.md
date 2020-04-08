@@ -38,6 +38,10 @@ Our `Makefile` is set up to detect and process de-multiplexed fastq's in the `da
 
 ### Populating Data Folders
 
+#### Barcode Map
+
+The `data` folder comes pre-loaded with `barcode-map.csv`, which defines the expected PCR amplicon target sequences. You will need to add to it if you design primers other than the ones we used (please see details [here][2]).
+
 #### Experimental Setup / Plate Maps
 
 Each folder within `data/plate-maps/` should contain a plate map for one experiment, in Microsoft Excel 2010+ format (please see our plate map spec [here][1]).
@@ -54,6 +58,7 @@ This will prompt you for some basic information about the sequencing run you wil
 You can provide that SampleSheet to your Illumina instrument. Alternatively, you can run the machine in manual mode and demultiplex _ex post facto_ with Illumina's [bcl2fastq utility](https://support.illumina.com/sequencing/sequencing_software/bcl2fastq-conversion-software.html).
 
 [1]:https://github.com/octantbio/SwabSeq/wiki/Plate-Map-Spec
+[2]:https://github.com/octantbio/SwabSeq/wiki/Barcode-Map-Spec
 
 #### Sequencing Data
 
