@@ -15,4 +15,6 @@ The file `data/barcode-map.csv` contains this basic information in a format and 
 
 ## Modifying
 
-To add a new set of barcode sequences to the barcode map, append them with a new, unique "bc_set." This will then be matched to the well-level data encoded in the plate map (see below) for the experiment that used that new bc_set.
+To add a new set of barcode sequences to the barcode map, append them with a new, unique "bc_set." This will then be matched to the well-level data encoded in the plate map (see spec [here][1]) for the experiment that used that new bc_set.
+
+[1]:https://github.com/octantbio/SwabSeq/wiki/Plate-Map-Spec
