@@ -35,3 +35,7 @@ or unzip the [latest release](https://github.com/octantbio/SwabSeq/releases) tar
 ## Hardware
 
 For optimal performance, we recommend deploying on a machine with at least 16 GB of RAM and 6 cores.
+
+# Next Steps
+
+See our [Analysis Setup instructions](https://github.com/octantbio/SwabSeq/wiki/Analysis-Setup)
