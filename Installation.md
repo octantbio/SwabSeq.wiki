@@ -9,7 +9,7 @@ Next, choose one of the following:
 **A.** Pull from DockerHub
 
 ```
-docker pull octant/swab-seq
+docker pull octant/swab-seq:latest
 ```
 
 **B.** Build it yourself
