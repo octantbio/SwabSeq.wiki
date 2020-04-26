@@ -86,7 +86,7 @@ First, spin up a new docker container
 
 ```
 docker run -d --rm \
-  -e PASSWORD=[YOUR_PASSWORD] \
+  -e PASSWORD=[SOME_PASSWORD] \
   -p 8787:8787 \
   -v /PATH/TO/SWAB-SEQ_DIR:/home/rstudio/SwabSeq \
   -v /PATH/TO/RAW-DATA:/PATH/TO/RAW-DATA \
@@ -97,6 +97,20 @@ docker run -d --rm \
 ```
 
 Where `/PATH/TO/RAW-DATA` is the path to wherever your raw sequencing data is stored. This is needed to ensure the symlinks from `src/link-data.py` are valid. If you copied the data over, you can remove that line.
+
+The flags perform the following:
+
+```
+-d -- run the container in the background
+--rum -- remove the container when it exits
+-e PASSWORD=... -- set a password for the Rstudio login (required by Rstudio)
+-p 8787:8787 -- bind the container's port to the host (effectively exposes 8787)
+-v -- mount [TARGET DIR]:[PATH DIR] (effectively exposes [TARGET DIR] to the container)
+-e USERID=... -- ensures that files modified from within the container will belong to you
+-e UMASK=... -- ensures files modified from within the container will have proper permissions
+--name=... -- name your container something
+swabseq:latest -- run the latest version of the swabseq container
+```
 
 ### Process the Data
 
@@ -132,7 +146,7 @@ You can drop into an RStudio session by pointing your browswer to `localhost:878
 
 ```
 username: rstudio
-password: [YOUR_PASSWORD]
+password: [SOME_PASSWORD]
 ```
 
 If you are running the docker image on a remote instance, you can access RStudio either by pointing your browser to `your.ip.address:8787` or by setting up an `ssh` tunnel from your local machine
