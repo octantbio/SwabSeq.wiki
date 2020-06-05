@@ -17,7 +17,7 @@ docker pull octant/swab-seq:latest
 ```
 git clone https://github.com/octantbio/SwabSeq.git
 cd octopus/docker
-docker build .
+docker build --tag swab-seq:latest .
 ```
 
 It is possible to run the analyses without `docker`, but we would not recommended it. If you insist, see the [dockerfile](https://github.com/octantbio/SwabSeq/blob/master/docker/Dockerfile) for help.
